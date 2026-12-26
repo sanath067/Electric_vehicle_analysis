@@ -1,5 +1,7 @@
 # Electric Vehicle Sales Analysis
 
+**Live demo:** https://sanath-ev-analysis.streamlit.app (the first visit may be slow while the app wakes up)
+
 ## Overview
 This project explores data about the electric vehicles (EVs) registered in Washington State, USA, using Python. It focuses on identifying adoption trends, geographic distribution, and popular vehicles through exploratory data analysis and visualization.
 
