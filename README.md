@@ -11,6 +11,7 @@ This project explores data about the electric vehicles (EVs) registered in Washi
 - Vehicle type comparison
 - Forecast, compared with newer official data
 - Data visualizations
+- Interactive dashboard with filters
 
 ## Technologies Used
 - Python
@@ -20,6 +21,7 @@ This project explores data about the electric vehicles (EVs) registered in Washi
 - Seaborn
 - SciPy
 - Jupyter Notebook
+- Streamlit and Altair
 
 ## Dataset
 [Electric Vehicle Population Data](https://data.wa.gov/d/f6w7-q2d2) by the Washington State Department of Licensing, in the version of early 2024 with 177,866 vehicles. It is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). `Electric_Vehicle_Population_Data.zip` contains the unchanged data.
@@ -27,8 +29,15 @@ This project explores data about the electric vehicles (EVs) registered in Washi
 The data lists the vehicles registered at one point in time. It does not contain sales or registration dates, so trends are shown by model year.
 
 ## How to Run
+Dashboard:
 ```bash
 pip install -r requirements.txt
+streamlit run app.py
+```
+
+Notebook with the full analysis:
+```bash
+pip install -r requirements-notebook.txt
 jupyter notebook Analysis.ipynb
 ```
 
